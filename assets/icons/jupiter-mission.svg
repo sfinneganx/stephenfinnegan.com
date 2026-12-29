@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 20 160 160">
+  <title>Jupiter Mission</title>
+  <path d="M 100 32 A 68 68 0 1 0 168 100" fill="none" stroke="#FF4F00" stroke-width="9" stroke-linecap="butt"/>
+  <path d="M 100 48 A 52 52 0 1 0 152 100" fill="none" stroke="#FF4F00" stroke-width="9" stroke-linecap="butt"/>
+  <circle cx="100" cy="100" r="29" fill="#FF4F00"/>
+  <circle cx="142.43" cy="57.57" r="13.5" fill="#FFFFFF"/>
+</svg>
